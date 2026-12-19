@@ -1,0 +1,6 @@
+Problem: People using local LLMs (3B-8B models) need reliable, tested system prompts but must scrape scattered sources like Hugging Face, blog posts, and GitHub gists - resulting in untested, inconsistent prompts that fail on real hardware. For example, a user downloads a "medical assistant" prompt from the internet, runs it on their 7B model laptop, and discovers the model ignores critical safety instructions due to poor prompt engineering.
+Who: AI practitioners, prompt engineers, local LLM hobbyists, and developers building local AI applications
+Today: They manually search and test prompts, copy-paste from blogs with unknown quality, or use generic templates. This wastes hours, produces unreliable results, and creates security/safety risks when safety instructions get omitted or malformed in real prompts.
+Alternatives: Hugging Face prompt collections (no automated testing, variable quality, no validation framework) and GitHub prompt repositories (fragmented, no testing infrastructure, often outdated or model-specific without clear compatibility info)
+Why this wins: A curated collection of real, tested system prompts with a Python CLI validator using pytest that checks prompt structure, safety compliance, format requirements, and model compatibility - all offline, no API keys needed, focused specifically on the 3B-8B local model range
+VERDICT: BUILD
